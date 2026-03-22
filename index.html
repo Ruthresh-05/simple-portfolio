@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ruthresh Portfolio</title>
+
+<style>
+
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+/* THEME */
+.container {
+    padding: 20px;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* DARK MODE */
+#theme-toggle:checked ~ .container {
+    background: #121212;
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* SECTIONS */
+section {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* DARK MODE SECTION */
+#theme-toggle:checked ~ .container section {
+    background: #1e1e1e;
+}
+
+/* SKILLS */
+ul {
+    padding-left: 20px;
+}
+
+/* TOGGLE BUTTON */
+.toggle-btn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    background: black;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* HIDE CHECKBOX */
+#theme-toggle {
+    display: none;
+}
+
+/* CERTIFICATE GRID */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* CERT CARD */
+.cert-card {
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.cert-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.cert-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* DARK MODE CARD */
+#theme-toggle:checked ~ .container .cert-card {
+    background: #1e1e1e;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TOGGLE -->
+<input type="checkbox" id="theme-toggle">
+<label for="theme-toggle" class="toggle-btn">🌙 / ☀️</label>
+
+<div class="container">
+
+<!-- HEADER -->
+<header>
+    <h1>RUTHRESH S</h1>
+    <p>EEE Student</p>
+</header>
+
+<!-- ABOUT -->
+<section>
+    <h2>About Me</h2>
+    <p>I am a 3rd year Electrical and Electronics Engineering student from Karpagam College of Engineering. I am interested in web development and learning new technologies.</p>
+</section>
+
+<!-- SKILLS -->
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML, CSS</li>
+        <li>Tamil, English, Japanese</li>
+    </ul>
+</section>
+
+<!-- PROJECT -->
+<section>
+    <h2>Project</h2>
+    <p>Medical chatbot using Wikipedia API with MongoDB fallback system for handling multilingual queries.</p>
+</section>
+
+<!-- CERTIFICATES -->
+<section>
+    <h2>Certificates</h2>
+
+    <div class="cert-grid">
+
+        <div class="cert-card">
+            <img src="cert1.jpeg">
+            <p>Arduino Training - IIT Bombay</p>
+        </div>
+
+        <div class="cert-card">
+            <img src="cert2.jpeg">
+            <p>Electric Bike Championship</p>
+        </div>
+
+        
+
+        <div class="cert-card">
+            <img src="cert4.jpeg">
+            <p>IEEE Webinar</p>
+        </div>
+
+        <div class="cert-card">
+            <img src="cert5.jpeg">
+            <p>VIT Workshop</p>
+        </div>
+        
+        <div class="cert-card">
+            <img src="cert3.jpeg">
+            <p>JLPT N5 Certification</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+    <h2>Contact</h2>
+    <p>Email: sruthresh555@gmail.com</p>
+    <p>Phone: 6382605653</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Ruthresh</p>
+</footer>
+
+</div>
+
+</body>
+</html>
